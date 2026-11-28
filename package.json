@@ -1,0 +1,10 @@
+{
+  "name": "chunai-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "初奈精密工厂多页静态网站本地服务",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
